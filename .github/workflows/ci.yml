@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Show the macOS and Xcode toolchain
+        run: |
+          sw_vers
+          uname -m
+          xcodebuild -version
+          swift --version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Check all four UI localisations
+        run: python3 scripts/check_localizations.py
+
+      - name: Run Swift package tests
+        run: swift test
+
+      - name: Regenerate the Xcode project from project.yml
+        run: xcodegen generate
+
+      - name: Build the app unsigned (compile check only)
+        run: xcodebuild -project NeatSafari.xcodeproj -scheme NeatSafari -configuration Debug -destination 'generic/platform=macOS' -derivedDataPath .build/xcode CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+
+      - name: Upload the unsigned compile-check app
+        uses: actions/upload-artifact@v4
+        with:
+          name: NeatSafari-unsigned
+          path: .build/xcode/Build/Products/Debug/NeatSafari.app
+          if-no-files-found: error
+          retention-days: 7

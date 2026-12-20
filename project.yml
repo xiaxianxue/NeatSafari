@@ -1,0 +1,97 @@
+name: NeatSafari
+
+options:
+  bundleIdPrefix: com.neatsafari
+  deploymentTarget:
+    macOS: "14.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  xcodeVersion: "27.3"
+
+packages:
+  NeatSafariCore:
+    path: .
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+    DEAD_CODE_STRIPPING: YES
+
+targets:
+  NeatSafari:
+    type: application
+    platform: macOS
+    sources:
+      - path: App/Sources
+      - path: App/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.neatsafari.app
+        PRODUCT_NAME: NeatSafari
+        INFOPLIST_FILE: App/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: App/NeatSafari.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - $(inherited)
+          - "@executable_path/../Frameworks"
+    dependencies:
+      - package: NeatSafariCore
+      - target: NeatSafari Extension
+        embed: true
+
+  NeatSafari Extension:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: extension/Sources
+      - path: extension/manifest.json
+        buildPhase: resources
+      - path: extension/background.js
+        buildPhase: resources
+      - path: extension/content.js
+        buildPhase: resources
+      - path: extension/popup.html
+        buildPhase: resources
+      - path: extension/popup.css
+        buildPhase: resources
+      - path: extension/popup.js
+        buildPhase: resources
+      - path: extension/_locales
+        type: folder
+        buildPhase: resources
+      - path: extension/icons
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.neatsafari.app.Extension
+        PRODUCT_NAME: NeatSafari Extension
+        INFOPLIST_FILE: extension/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: extension/NeatSafariExtension.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - $(inherited)
+          - "@executable_path/../Frameworks"
+          - "@executable_path/../../../../Frameworks"
+    dependencies:
+      - package: NeatSafariCore
+
+schemes:
+  NeatSafari:
+    build:
+      targets:
+        NeatSafari: all
+        NeatSafari Extension: all
+    run:
+      config: Debug
+    archive:
+      config: Release

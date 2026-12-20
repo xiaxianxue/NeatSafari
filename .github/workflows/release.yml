@@ -1,0 +1,58 @@
+name: Build release artifacts
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Check localisations and run unit tests
+        run: |
+          python3 scripts/check_localizations.py
+          swift test
+
+      - name: Regenerate the Xcode project
+        run: xcodegen generate
+
+      - name: Build unsigned Release app (compile check only)
+        run: xcodebuild -project NeatSafari.xcodeproj -scheme NeatSafari -configuration Release -destination 'generic/platform=macOS' -derivedDataPath .build/xcode CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+
+      - name: Package artifact and checksum
+        run: |
+          mkdir -p dist
+          ditto -c -k --sequesterRsrc --keepParent .build/xcode/Build/Products/Release/NeatSafari.app dist/NeatSafari-unsigned.zip
+          printf '%s\n' 'UNSIGNED COMPILE-CHECK ARTIFACT. This build cannot load the Safari extension through App Groups. See docs/RELEASE.md for the required Developer ID team-signed build.' > dist/README-UNSIGNED.txt
+          (cd dist && shasum -a 256 NeatSafari-unsigned.zip > SHA256SUMS.txt)
+
+      - name: Upload unsigned artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: NeatSafari-unsigned
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish GitHub Release for a version tag
+        if: ${{ startsWith(github.ref, 'refs/tags/v') }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/NeatSafari-unsigned.zip dist/SHA256SUMS.txt dist/README-UNSIGNED.txt --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/NeatSafari-unsigned.zip dist/SHA256SUMS.txt dist/README-UNSIGNED.txt --title "NeatSafari $GITHUB_REF_NAME (unsigned compile-check)" --notes-file dist/README-UNSIGNED.txt
+          fi

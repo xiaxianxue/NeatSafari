@@ -1,0 +1,82 @@
+{
+  "extensionName": {
+    "message": "NeatSafari Download Manager",
+    "description": "extensionName"
+  },
+  "extensionDescription": {
+    "message": "Hands download links to the NeatSafari macOS app. Includes click capture and an optional one-shot HTTPS lease.",
+    "description": "extensionDescription"
+  },
+  "actionTitle": {
+    "message": "Open NeatSafari controls",
+    "description": "actionTitle"
+  },
+  "menuDownloadLink": {
+    "message": "Download link with NeatSafari",
+    "description": "menuDownloadLink"
+  },
+  "menuDownloadPage": {
+    "message": "Download this page with NeatSafari",
+    "description": "menuDownloadPage"
+  },
+  "popupChecking": {
+    "message": "Checking NeatSafari…",
+    "description": "popupChecking"
+  },
+  "popupAppRunning": {
+    "message": "NeatSafari is running.",
+    "description": "popupAppRunning"
+  },
+  "popupAppNotRunning": {
+    "message": "NeatSafari is not running. Open the app first.",
+    "description": "popupAppNotRunning"
+  },
+  "popupEnhancedOn": {
+    "message": "Enhanced HTTPS: on for this session",
+    "description": "popupEnhancedOn"
+  },
+  "popupEnhancedOff": {
+    "message": "Enhanced HTTPS: off",
+    "description": "popupEnhancedOff"
+  },
+  "popupRefresh": {
+    "message": "Refresh",
+    "description": "popupRefresh"
+  },
+  "popupDownloadPage": {
+    "message": "Download this page",
+    "description": "popupDownloadPage"
+  },
+  "popupUrlPlaceholder": {
+    "message": "Paste a download URL",
+    "description": "popupUrlPlaceholder"
+  },
+  "popupDownloadUrl": {
+    "message": "Download URL",
+    "description": "popupDownloadUrl"
+  },
+  "popupOpenApp": {
+    "message": "Bring NeatSafari to the Front",
+    "description": "popupOpenApp"
+  },
+  "popupFooter": {
+    "message": "Enhanced HTTPS covers ordinary link clicks only; it is off unless you enable it in the app.",
+    "description": "popupFooter"
+  },
+  "popupUnavailable": {
+    "message": "The native app did not respond. Is NeatSafari running?",
+    "description": "popupUnavailable"
+  },
+  "popupInvalidUrl": {
+    "message": "Enter an http or https URL.",
+    "description": "popupInvalidUrl"
+  },
+  "popupRequestFailed": {
+    "message": "Request failed:",
+    "description": "popupRequestFailed"
+  },
+  "popupEnqueued": {
+    "message": "Download started:",
+    "description": "popupEnqueued"
+  }
+}

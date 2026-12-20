@@ -1,0 +1,82 @@
+{
+  "extensionName": {
+    "message": "NeatSafari 下载管理器",
+    "description": "extensionName"
+  },
+  "extensionDescription": {
+    "message": "将下载链接交给 NeatSafari macOS 应用。包含点击捕获与可选的一次性 HTTPS 租约。",
+    "description": "extensionDescription"
+  },
+  "actionTitle": {
+    "message": "打开 NeatSafari 控件",
+    "description": "actionTitle"
+  },
+  "menuDownloadLink": {
+    "message": "用 NeatSafari 下载链接",
+    "description": "menuDownloadLink"
+  },
+  "menuDownloadPage": {
+    "message": "用 NeatSafari 下载此页面",
+    "description": "menuDownloadPage"
+  },
+  "popupChecking": {
+    "message": "正在检查 NeatSafari…",
+    "description": "popupChecking"
+  },
+  "popupAppRunning": {
+    "message": "NeatSafari 正在运行。",
+    "description": "popupAppRunning"
+  },
+  "popupAppNotRunning": {
+    "message": "NeatSafari 未运行。请先打开应用。",
+    "description": "popupAppNotRunning"
+  },
+  "popupEnhancedOn": {
+    "message": "增强 HTTPS：本次会话已启用",
+    "description": "popupEnhancedOn"
+  },
+  "popupEnhancedOff": {
+    "message": "增强 HTTPS：已关闭",
+    "description": "popupEnhancedOff"
+  },
+  "popupRefresh": {
+    "message": "刷新",
+    "description": "popupRefresh"
+  },
+  "popupDownloadPage": {
+    "message": "下载此页面",
+    "description": "popupDownloadPage"
+  },
+  "popupUrlPlaceholder": {
+    "message": "粘贴下载 URL",
+    "description": "popupUrlPlaceholder"
+  },
+  "popupDownloadUrl": {
+    "message": "下载 URL",
+    "description": "popupDownloadUrl"
+  },
+  "popupOpenApp": {
+    "message": "将 NeatSafari 置于最前",
+    "description": "popupOpenApp"
+  },
+  "popupFooter": {
+    "message": "增强 HTTPS 只涵盖普通链接点击；除非你在应用中启用，否则它不会生效。",
+    "description": "popupFooter"
+  },
+  "popupUnavailable": {
+    "message": "原生应用没有响应。NeatSafari 是否正在运行？",
+    "description": "popupUnavailable"
+  },
+  "popupInvalidUrl": {
+    "message": "请输入 http 或 https URL。",
+    "description": "popupInvalidUrl"
+  },
+  "popupRequestFailed": {
+    "message": "请求失败：",
+    "description": "popupRequestFailed"
+  },
+  "popupEnqueued": {
+    "message": "已开始下载：",
+    "description": "popupEnqueued"
+  }
+}

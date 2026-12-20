@@ -1,0 +1,82 @@
+{
+  "extensionName": {
+    "message": "NeatSafari 下載管理員",
+    "description": "extensionName"
+  },
+  "extensionDescription": {
+    "message": "將下載連結交給 NeatSafari macOS 應用程式。包含點擊捕獲與可選的一次性 HTTPS 租約。",
+    "description": "extensionDescription"
+  },
+  "actionTitle": {
+    "message": "開啟 NeatSafari 控制項",
+    "description": "actionTitle"
+  },
+  "menuDownloadLink": {
+    "message": "用 NeatSafari 下載連結",
+    "description": "menuDownloadLink"
+  },
+  "menuDownloadPage": {
+    "message": "用 NeatSafari 下載此頁面",
+    "description": "menuDownloadPage"
+  },
+  "popupChecking": {
+    "message": "正在檢查 NeatSafari…",
+    "description": "popupChecking"
+  },
+  "popupAppRunning": {
+    "message": "NeatSafari 正在執行。",
+    "description": "popupAppRunning"
+  },
+  "popupAppNotRunning": {
+    "message": "NeatSafari 未執行。請先開啟應用程式。",
+    "description": "popupAppNotRunning"
+  },
+  "popupEnhancedOn": {
+    "message": "增強 HTTPS：本次工作階段已啟用",
+    "description": "popupEnhancedOn"
+  },
+  "popupEnhancedOff": {
+    "message": "增強 HTTPS：已關閉",
+    "description": "popupEnhancedOff"
+  },
+  "popupRefresh": {
+    "message": "重新整理",
+    "description": "popupRefresh"
+  },
+  "popupDownloadPage": {
+    "message": "下載此頁面",
+    "description": "popupDownloadPage"
+  },
+  "popupUrlPlaceholder": {
+    "message": "貼上下載 URL",
+    "description": "popupUrlPlaceholder"
+  },
+  "popupDownloadUrl": {
+    "message": "下載 URL",
+    "description": "popupDownloadUrl"
+  },
+  "popupOpenApp": {
+    "message": "將 NeatSafari 帶到最前面",
+    "description": "popupOpenApp"
+  },
+  "popupFooter": {
+    "message": "增強 HTTPS 只涵蓋一般連結點擊；除非你在應用程式中啟用，否則它不會作用。",
+    "description": "popupFooter"
+  },
+  "popupUnavailable": {
+    "message": "原生應用程式沒有回應。NeatSafari 是否正在執行？",
+    "description": "popupUnavailable"
+  },
+  "popupInvalidUrl": {
+    "message": "請輸入 http 或 https URL。",
+    "description": "popupInvalidUrl"
+  },
+  "popupRequestFailed": {
+    "message": "要求失敗：",
+    "description": "popupRequestFailed"
+  },
+  "popupEnqueued": {
+    "message": "已開始下載：",
+    "description": "popupEnqueued"
+  }
+}

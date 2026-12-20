@@ -1,0 +1,82 @@
+{
+  "extensionName": {
+    "message": "NeatSafari ダウンロードマネージャー",
+    "description": "extensionName"
+  },
+  "extensionDescription": {
+    "message": "ダウンロードリンクを NeatSafari macOS アプリへ渡します。クリックキャプチャと任意のワンショット HTTPS リースに対応。",
+    "description": "extensionDescription"
+  },
+  "actionTitle": {
+    "message": "NeatSafari の操作を開く",
+    "description": "actionTitle"
+  },
+  "menuDownloadLink": {
+    "message": "NeatSafari でこのリンクをダウンロード",
+    "description": "menuDownloadLink"
+  },
+  "menuDownloadPage": {
+    "message": "NeatSafari でこのページをダウンロード",
+    "description": "menuDownloadPage"
+  },
+  "popupChecking": {
+    "message": "NeatSafari を確認中…",
+    "description": "popupChecking"
+  },
+  "popupAppRunning": {
+    "message": "NeatSafari は実行中です。",
+    "description": "popupAppRunning"
+  },
+  "popupAppNotRunning": {
+    "message": "NeatSafari は実行されていません。まずアプリを開いてください。",
+    "description": "popupAppNotRunning"
+  },
+  "popupEnhancedOn": {
+    "message": "拡張 HTTPS：このセッションで有効",
+    "description": "popupEnhancedOn"
+  },
+  "popupEnhancedOff": {
+    "message": "拡張 HTTPS：オフ",
+    "description": "popupEnhancedOff"
+  },
+  "popupRefresh": {
+    "message": "更新",
+    "description": "popupRefresh"
+  },
+  "popupDownloadPage": {
+    "message": "このページをダウンロード",
+    "description": "popupDownloadPage"
+  },
+  "popupUrlPlaceholder": {
+    "message": "ダウンロード URL を貼り付け",
+    "description": "popupUrlPlaceholder"
+  },
+  "popupDownloadUrl": {
+    "message": "URL をダウンロード",
+    "description": "popupDownloadUrl"
+  },
+  "popupOpenApp": {
+    "message": "NeatSafari を前面に表示",
+    "description": "popupOpenApp"
+  },
+  "popupFooter": {
+    "message": "拡張 HTTPS が対象とするのは通常のリンククリックのみです。アプリで有効にしない限りオフです。",
+    "description": "popupFooter"
+  },
+  "popupUnavailable": {
+    "message": "ネイティブアプリが応答しません。NeatSafari は実行中ですか？",
+    "description": "popupUnavailable"
+  },
+  "popupInvalidUrl": {
+    "message": "http または https の URL を入力してください。",
+    "description": "popupInvalidUrl"
+  },
+  "popupRequestFailed": {
+    "message": "リクエストに失敗しました：",
+    "description": "popupRequestFailed"
+  },
+  "popupEnqueued": {
+    "message": "ダウンロードを開始しました：",
+    "description": "popupEnqueued"
+  }
+}

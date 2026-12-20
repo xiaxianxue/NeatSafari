@@ -1,0 +1,614 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12BA7CB6FDFE08156632CFF9 /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 5D6186878305EEA684A36B11 /* _locales */; };
+		236E1BCC6F786AD9411A991C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 92699E7E46FCA7F6ACB6E7BD /* Assets.xcassets */; };
+		247277B5237A929709931AAD /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CD45BF42A08442CEA2C3A71 /* SafariWebExtensionHandler.swift */; };
+		26A2FBE89F51A19E5B6E8343 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = EDA3579DFC89F8BF3CA4D2A0 /* manifest.json */; };
+		33795D418E9E9369EA7CA0DE /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = DAE2CDA044711A2CB15CAC65 /* Localizable.strings */; };
+		4888A3329CA6439147382F74 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 6D6E87ACD0232D6ABDCC9658 /* popup.css */; };
+		4AD4B3315A6E891750B24C29 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 74D360989772296234FE5B98 /* popup.html */; };
+		6A54B34D68F62B32E3B5BEC4 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 3141CD81333CE087195BD964 /* background.js */; };
+		6C6DD8ECE04079E8094AD7E7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFCCF53B50AE14A7324B773A /* ContentView.swift */; };
+		6CDC5EB41C0CB98DCA5F4B59 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = CDBCEC2EB077E32FEA744CEE /* content.js */; };
+		7E6CCF7A439454D64291263A /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AB3DF502EB4AD8D7CF9A28F /* DownloadManager.swift */; };
+		7EABD12740C034E2902A84FE /* NeatSafariCore in Frameworks */ = {isa = PBXBuildFile; productRef = A23D72BA99CCCDA34A796129 /* NeatSafariCore */; };
+		834587D1203C8495B0C3B277 /* SystemProxyController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9052499DEB3CFC3941DC3B1 /* SystemProxyController.swift */; };
+		88B0A1B79C114E4C71301C11 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 29237F2A61346B4E7E23142C /* icons */; };
+		930D2B8C637AF74C6F56A912 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E073A78682767A0619CDC49 /* AppModel.swift */; };
+		A5CECC9AFE3DD65CFE6D826D /* CertificateAuthority.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1F53520C2DE1433D0BEDAE /* CertificateAuthority.swift */; };
+		A89C5C1BF7998BB925AC6CBA /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E18BA42E256B07ACEC17DFE /* L10n.swift */; };
+		AD24AF48C11428F0F84FEDCC /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 3543A43C02E68C414B0A6857 /* popup.js */; };
+		AE773EE7D6E8FE46DF1A68F8 /* NeatSafari Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8015C3B734A6530CCFC17EC2 /* NeatSafari Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B3B8D66184F9E401F697B10B /* TinyHTTPSProxy.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC7BB4B88CABF3ED0B936931 /* TinyHTTPSProxy.swift */; };
+		BE122254F81D51186FFAD709 /* ControlServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D4B0B465D572596F03C8CF3 /* ControlServer.swift */; };
+		D2DEB072CDC0F4493399630F /* NeatSafariCore in Frameworks */ = {isa = PBXBuildFile; productRef = 946E75B1B88C9A09BF644261 /* NeatSafariCore */; };
+		ED283E418F92BF83DEC68B43 /* TLSChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD47A3DC7D85C1CBF9691F11 /* TLSChannel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8EE1F705D3F333FAE296FF2D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D34EC9CC333111EA3A957232 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 21F3D81943CF624D9A02D56A;
+			remoteInfo = "NeatSafari Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F25AE65CDA8FE5C15D7A4A83 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AE773EE7D6E8FE46DF1A68F8 /* NeatSafari Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		013D91EDEDE484B24701E01C /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		0E073A78682767A0619CDC49 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		0E18BA42E256B07ACEC17DFE /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		29237F2A61346B4E7E23142C /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = extension/icons; sourceTree = SOURCE_ROOT; };
+		3026C22D3461CEDF1EF88A2E /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		3141CD81333CE087195BD964 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = background.js; sourceTree = "<group>"; };
+		3543A43C02E68C414B0A6857 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		4C70B11ACBCD5A5B9B08B1E1 /* NeatSafari.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeatSafari.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CD45BF42A08442CEA2C3A71 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		5AB3DF502EB4AD8D7CF9A28F /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		5B08597678FF9080C9C6C67A /* neat-safari */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "neat-safari"; path = .; sourceTree = SOURCE_ROOT; };
+		5D6186878305EEA684A36B11 /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = extension/_locales; sourceTree = SOURCE_ROOT; };
+		6BC98D57E8416F4C28309604 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6D6E87ACD0232D6ABDCC9658 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
+		74D360989772296234FE5B98 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
+		7E1F53520C2DE1433D0BEDAE /* CertificateAuthority.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateAuthority.swift; sourceTree = "<group>"; };
+		8015C3B734A6530CCFC17EC2 /* NeatSafari Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "NeatSafari Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		92699E7E46FCA7F6ACB6E7BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9D4B0B465D572596F03C8CF3 /* ControlServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlServer.swift; sourceTree = "<group>"; };
+		A9052499DEB3CFC3941DC3B1 /* SystemProxyController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemProxyController.swift; sourceTree = "<group>"; };
+		BD47A3DC7D85C1CBF9691F11 /* TLSChannel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSChannel.swift; sourceTree = "<group>"; };
+		C595972C7F9902ABF9F87CC1 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		CDBCEC2EB077E32FEA744CEE /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = content.js; sourceTree = "<group>"; };
+		EC7BB4B88CABF3ED0B936931 /* TinyHTTPSProxy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyHTTPSProxy.swift; sourceTree = "<group>"; };
+		EDA3579DFC89F8BF3CA4D2A0 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		EFCCF53B50AE14A7324B773A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7BD52759EBE5B4439EC29E5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2DEB072CDC0F4493399630F /* NeatSafariCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BFDC52901EEC0716A213597C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7EABD12740C034E2902A84FE /* NeatSafariCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0965BFE075DB1A5452AE9DCA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4CD45BF42A08442CEA2C3A71 /* SafariWebExtensionHandler.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		42D3EE533ADF640EEED711D2 = {
+			isa = PBXGroup;
+			children = (
+				F3277A63B84B9C97FDFD1759 /* App */,
+				F19745A16B0EF4A8CFFA11C8 /* extension */,
+				CAA29D0A17DE02B89F463C53 /* Packages */,
+				958F2CF76F69B495BEB6B38A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7244E227164F9C93553D7734 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				0E073A78682767A0619CDC49 /* AppModel.swift */,
+				7E1F53520C2DE1433D0BEDAE /* CertificateAuthority.swift */,
+				EFCCF53B50AE14A7324B773A /* ContentView.swift */,
+				9D4B0B465D572596F03C8CF3 /* ControlServer.swift */,
+				5AB3DF502EB4AD8D7CF9A28F /* DownloadManager.swift */,
+				0E18BA42E256B07ACEC17DFE /* L10n.swift */,
+				A9052499DEB3CFC3941DC3B1 /* SystemProxyController.swift */,
+				EC7BB4B88CABF3ED0B936931 /* TinyHTTPSProxy.swift */,
+				BD47A3DC7D85C1CBF9691F11 /* TLSChannel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		958F2CF76F69B495BEB6B38A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8015C3B734A6530CCFC17EC2 /* NeatSafari Extension.appex */,
+				4C70B11ACBCD5A5B9B08B1E1 /* NeatSafari.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AF1F9A5E2CCFB0BC3973DE32 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				92699E7E46FCA7F6ACB6E7BD /* Assets.xcassets */,
+				DAE2CDA044711A2CB15CAC65 /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CAA29D0A17DE02B89F463C53 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				5B08597678FF9080C9C6C67A /* neat-safari */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		F19745A16B0EF4A8CFFA11C8 /* extension */ = {
+			isa = PBXGroup;
+			children = (
+				5D6186878305EEA684A36B11 /* _locales */,
+				3141CD81333CE087195BD964 /* background.js */,
+				CDBCEC2EB077E32FEA744CEE /* content.js */,
+				29237F2A61346B4E7E23142C /* icons */,
+				EDA3579DFC89F8BF3CA4D2A0 /* manifest.json */,
+				6D6E87ACD0232D6ABDCC9658 /* popup.css */,
+				74D360989772296234FE5B98 /* popup.html */,
+				3543A43C02E68C414B0A6857 /* popup.js */,
+				0965BFE075DB1A5452AE9DCA /* Sources */,
+			);
+			path = extension;
+			sourceTree = "<group>";
+		};
+		F3277A63B84B9C97FDFD1759 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AF1F9A5E2CCFB0BC3973DE32 /* Resources */,
+				7244E227164F9C93553D7734 /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		21F3D81943CF624D9A02D56A /* NeatSafari Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C88749CB389E47AE8F3A3B9F /* Build configuration list for PBXNativeTarget "NeatSafari Extension" */;
+			buildPhases = (
+				F7C1E840905B309B325665C0 /* Sources */,
+				E83B926DB30C547F9826BDC3 /* Resources */,
+				BFDC52901EEC0716A213597C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "NeatSafari Extension";
+			packageProductDependencies = (
+				A23D72BA99CCCDA34A796129 /* NeatSafariCore */,
+			);
+			productName = "NeatSafari Extension";
+			productReference = 8015C3B734A6530CCFC17EC2 /* NeatSafari Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6F99E93B27B8C96FBD696D79 /* NeatSafari */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BB8FCB1C6A8CFF5B75CBC5F /* Build configuration list for PBXNativeTarget "NeatSafari" */;
+			buildPhases = (
+				A6E1FC38C8862353335D2B30 /* Sources */,
+				86A2A8CDAB0C4E8022D760F7 /* Resources */,
+				7BD52759EBE5B4439EC29E5F /* Frameworks */,
+				F25AE65CDA8FE5C15D7A4A83 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5D137A9F4537D274CCBD31F2 /* PBXTargetDependency */,
+			);
+			name = NeatSafari;
+			packageProductDependencies = (
+				946E75B1B88C9A09BF644261 /* NeatSafariCore */,
+			);
+			productName = NeatSafari;
+			productReference = 4C70B11ACBCD5A5B9B08B1E1 /* NeatSafari.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D34EC9CC333111EA3A957232 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					21F3D81943CF624D9A02D56A = {
+						ProvisioningStyle = Automatic;
+					};
+					6F99E93B27B8C96FBD696D79 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5CEB407D3B719F19D1686DA8 /* Build configuration list for PBXProject "NeatSafari" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ja,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 42D3EE533ADF640EEED711D2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D4BA2E1CCDC69F33B7B06352 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 958F2CF76F69B495BEB6B38A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6F99E93B27B8C96FBD696D79 /* NeatSafari */,
+				21F3D81943CF624D9A02D56A /* NeatSafari Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		86A2A8CDAB0C4E8022D760F7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				236E1BCC6F786AD9411A991C /* Assets.xcassets in Resources */,
+				33795D418E9E9369EA7CA0DE /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E83B926DB30C547F9826BDC3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12BA7CB6FDFE08156632CFF9 /* _locales in Resources */,
+				6A54B34D68F62B32E3B5BEC4 /* background.js in Resources */,
+				6CDC5EB41C0CB98DCA5F4B59 /* content.js in Resources */,
+				88B0A1B79C114E4C71301C11 /* icons in Resources */,
+				26A2FBE89F51A19E5B6E8343 /* manifest.json in Resources */,
+				4888A3329CA6439147382F74 /* popup.css in Resources */,
+				4AD4B3315A6E891750B24C29 /* popup.html in Resources */,
+				AD24AF48C11428F0F84FEDCC /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A6E1FC38C8862353335D2B30 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				930D2B8C637AF74C6F56A912 /* AppModel.swift in Sources */,
+				A5CECC9AFE3DD65CFE6D826D /* CertificateAuthority.swift in Sources */,
+				6C6DD8ECE04079E8094AD7E7 /* ContentView.swift in Sources */,
+				BE122254F81D51186FFAD709 /* ControlServer.swift in Sources */,
+				7E6CCF7A439454D64291263A /* DownloadManager.swift in Sources */,
+				A89C5C1BF7998BB925AC6CBA /* L10n.swift in Sources */,
+				834587D1203C8495B0C3B277 /* SystemProxyController.swift in Sources */,
+				ED283E418F92BF83DEC68B43 /* TLSChannel.swift in Sources */,
+				B3B8D66184F9E401F697B10B /* TinyHTTPSProxy.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7C1E840905B309B325665C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				247277B5237A929709931AAD /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5D137A9F4537D274CCBD31F2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 21F3D81943CF624D9A02D56A /* NeatSafari Extension */;
+			targetProxy = 8EE1F705D3F333FAE296FF2D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		DAE2CDA044711A2CB15CAC65 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C595972C7F9902ABF9F87CC1 /* en */,
+				6BC98D57E8416F4C28309604 /* ja */,
+				013D91EDEDE484B24701E01C /* zh-Hans */,
+				3026C22D3461CEDF1EF88A2E /* zh-Hant */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		42913AFB54D77A6DECB5E37C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = extension/NeatSafariExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neatsafari.app.Extension;
+				PRODUCT_NAME = "NeatSafari Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		612F31EC02E46F7787FD3F0E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = extension/NeatSafariExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neatsafari.app.Extension;
+				PRODUCT_NAME = "NeatSafari Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		695BEC675FCD66FB4D3B0A69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/NeatSafari.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neatsafari.app;
+				PRODUCT_NAME = NeatSafari;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A674D74B782656B411AE6E38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BDE8AECFCAC2DE8723160237 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/NeatSafari.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.neatsafari.app;
+				PRODUCT_NAME = NeatSafari;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F3AB39CAE7F9DD1E9F7D72E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2BB8FCB1C6A8CFF5B75CBC5F /* Build configuration list for PBXNativeTarget "NeatSafari" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				695BEC675FCD66FB4D3B0A69 /* Debug */,
+				BDE8AECFCAC2DE8723160237 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5CEB407D3B719F19D1686DA8 /* Build configuration list for PBXProject "NeatSafari" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A674D74B782656B411AE6E38 /* Debug */,
+				F3AB39CAE7F9DD1E9F7D72E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C88749CB389E47AE8F3A3B9F /* Build configuration list for PBXNativeTarget "NeatSafari Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				612F31EC02E46F7787FD3F0E /* Debug */,
+				42913AFB54D77A6DECB5E37C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D4BA2E1CCDC69F33B7B06352 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		946E75B1B88C9A09BF644261 /* NeatSafariCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NeatSafariCore;
+		};
+		A23D72BA99CCCDA34A796129 /* NeatSafariCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NeatSafariCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D34EC9CC333111EA3A957232 /* Project object */;
+}

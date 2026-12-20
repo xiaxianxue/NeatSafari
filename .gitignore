@@ -1,0 +1,13 @@
+# Build products and local state
+.build/
+DerivedData/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Local signing / release material must never be committed
+*.p12
+*.cer
+*.mobileprovision
+ExportOptions.plist

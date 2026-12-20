@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>__MSG_extensionName__</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="icons/icon-48.png" alt="" width="44" height="44">
+    <div>
+      <h1>__MSG_extensionName__</h1>
+      <p id="app-state" class="status muted" aria-live="polite">__MSG_popupChecking__</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <p id="enhanced-state" class="enhanced muted"></p>
+    <button id="refresh" class="text-button" type="button">__MSG_popupRefresh__</button>
+  </section>
+
+  <p id="message" class="message" role="status" hidden></p>
+
+  <section class="actions">
+    <button id="download-page" class="primary" type="button">__MSG_popupDownloadPage__</button>
+    <div class="url-row">
+      <input id="url" type="url" inputmode="url" autocomplete="off"
+             placeholder="__MSG_popupUrlPlaceholder__" aria-label="__MSG_popupUrlPlaceholder__">
+      <button id="download-url" type="button">__MSG_popupDownloadUrl__</button>
+    </div>
+  </section>
+
+  <footer>
+    <button id="open-app" class="text-button" type="button">__MSG_popupOpenApp__</button>
+    <p class="note">__MSG_popupFooter__</p>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
